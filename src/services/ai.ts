@@ -58,7 +58,7 @@ export class AIService {
 
   public static async detectAd(videoInfo: VideoInfo): Promise<{ text: string; provider: string; model: string }> {
     return this.invokeModel(
-      `你是一个专业的视频内容分析师，专门识别视频中的植入广告。${NORMAL_AD_RULES}`,
+      '你是一个专业的视频内容分析师，专门识别视频中的植入广告。只有当内容明确包含商业推广、产品推荐且有明确的购买引导时，才认定为广告。',
       this.buildPrompt(videoInfo),
       'json',
       { kind: 'detect_ad', videoInfo, restricted: false }
@@ -90,8 +90,8 @@ ${NORMAL_AD_RULES}
 请严格按照检测规则进行判断，以json格式输出（无注释）：
 {
   "exist": <bool. true表示存在广告，false表示不存在广告>,
-  "good_name": <list[string]. 广告的商品、品牌、平台或服务名称>,
-  "index_lists": <list[list[int]]. 二维数组，每一行是[start, end]，表示一段完整广告的开头结尾字幕index，包含推广引入，截止于恢复正文之前>
+  "good_name": <list[string]. 广告的商品名称>,
+  "index_lists": <list[list[int]]. 二维数组，每一行是[start, end]，表示一段*完整*广告的开头结尾字幕index，包含商品介绍前的引入和结尾后的推荐性、煽动购买的语言>
 }`;
     console.log('【VideoAIGuard】构建提示词成功:', { prompt });
     return prompt;
