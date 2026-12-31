@@ -57,7 +57,7 @@ function compactId(id: string, maxLen = 28): string {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-  const version = chrome.runtime.getManifest?.().version || '2.0.4';
+  const version = chrome.runtime.getManifest?.().version || '2.0.5';
   el('extVersion').textContent = `v${version}`;
 
   const toastEl = el<HTMLDivElement>('toast');

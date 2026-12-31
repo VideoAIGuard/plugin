@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img alt="version" src="https://img.shields.io/badge/version-v2.0.4-blue" />
+  <img alt="version" src="https://img.shields.io/badge/version-v2.0.5-blue" />
   <img alt="license" src="https://img.shields.io/badge/license-GPL--2.0-green" />
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5.9-3178c6?logo=typescript&logoColor=white" />
   <img alt="Bilibili" src="https://img.shields.io/badge/Bilibili-Full-fb7299" />
@@ -132,6 +132,7 @@ All feedback updates the page immediately and syncs in the background.
 
 ## Recent updates
 
+- **v2.0.5**: Tightened the normal-mode AI ad detection prompt (restored explicit commercial promotion + purchase guidance criteria and pure review/introduction exclusions, while enforcing link-title matching only when pinned comment links exist); added collapsible & persistent player ad controls (#55); added third-party data sharing controls, proxy consent tooltips, and privacy policy disclosures; upgraded the Options visual tutorial.
 - **v2.0.4**: Added cross-platform comment & profile three-category blocking across Bilibili, Douyin, and Xiaohongshu; launched the dedicated Options page (100K+ external blocklist manager, creator allowlist, per-platform / card-badge / shared-pool toggles); fixed dynamic feed badge placement (#53) and Douyin comment reporting race; migrated to the `VideoAIGuard` org.
 - **v2.0.3**: Added Bilibili official AI account tag detection & low-rate background scanner; refined three-tier AI script score colors (gray/yellow/pink); tightened per-feature toggle enforcement.
 - **v2.0.2**: Added multi-origin primary/backup shared backends with `/health` checks, three-category comment marking with Bilibili whitelist protection, AI script criteria v4, and split out [VideoAIGuard/server](https://github.com/VideoAIGuard/server).
