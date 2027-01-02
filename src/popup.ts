@@ -106,6 +106,7 @@ const SDK_PRESETS: Record<LLMProvider, BaseUrlPreset[]> = {
     { name: '百度 Coding Plan', baseUrl: 'https://qianfan.baidubce.com/v2/coding', actionLabel: '注册', actionUrl: 'https://cloud.baidu.com/product-s/qianfan_home' },
     { name: '302.AI', baseUrl: 'https://api.302.ai/v1', actionLabel: '注册', actionUrl: 'https://share.302.ai/ckUgCA' },
     { name: 'Requesty API', baseUrl: 'https://router.requesty.ai/v1', actionLabel: '注册', actionUrl: 'https://app.requesty.ai/join?ref=d9bb6cf2' },
+    { name: 'AI API (aiapi.network)', baseUrl: 'https://api.aiapi.network/v1', actionLabel: '获取密钥', actionUrl: 'https://aiapi.network/keys' },
   ],
   anthropic: [
     { name: 'Vercel AI Gateway', baseUrl: 'https://ai-gateway.vercel.sh', actionLabel: '控制台', actionUrl: 'https://vercel.com/ai-gateway' },
